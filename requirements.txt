@@ -1,0 +1,8 @@
+google-genai
+fastembed
+psycopg[binary]
+pgvector
+numpy
+python-dotenv
+pypdf
+beautifulsoup4
