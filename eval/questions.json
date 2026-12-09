@@ -1,0 +1,32 @@
+[
+    {"id": "C1", "type": "conceptual", "question": "How do I limit how much CPU and memory a container can use?", "relevant": ["configuration/manage-resources-containers.md", "workloads/pods/_index.md"]},
+    {"id": "C2", "type": "conceptual", "question": "What is the difference between a Deployment and a StatefulSet?", "relevant": ["workloads/controllers/statefulset.md", "workloads/controllers/deployment.md"]},
+    {"id": "C3", "type": "conceptual", "question": "How does a Service decide which Pods get its traffic?", "relevant": ["services-networking/service.md"]},
+    {"id": "C4", "type": "conceptual", "question": "When does Kubernetes evict Pods because a node is low on memory?", "relevant": ["scheduling-eviction/node-pressure-eviction.md"]},
+    {"id": "C5", "type": "conceptual", "question": "How should I store passwords for my application?", "relevant": ["configuration/secret.md", "security/secrets-good-practices.md"]},
+    {"id": "C6", "type": "conceptual", "question": "What are the quality of service classes for Pods?", "relevant": ["workloads/pods/pod-qos.md"]},
+    {"id": "C7", "type": "conceptual", "question": "What is the difference between liveness, readiness and startup probes?", "relevant": ["workloads/pods/probes.md", "workloads/pods/pod-lifecycle.md"]},
+    {"id": "C8", "type": "conceptual", "question": "What are init containers and when do they run?", "relevant": ["workloads/pods/init-containers.md"]},
+
+    {"id": "E1", "type": "exact-term", "question": "What does CrashLoopBackOff mean?", "relevant": ["workloads/pods/pod-lifecycle.md"]},
+    {"id": "E2", "type": "exact-term", "question": "What does maxSurge control?", "relevant": ["workloads/controllers/deployment.md", "workloads/management.md"]},
+    {"id": "E3", "type": "exact-term", "question": "What is ttlSecondsAfterFinished used for?", "relevant": ["workloads/controllers/ttlafterfinished.md", "workloads/controllers/job.md"]},
+    {"id": "E4", "type": "exact-term", "question": "What is podManagementPolicy?", "relevant": ["workloads/controllers/statefulset.md"]},
+    {"id": "E5", "type": "exact-term", "question": "What does backoffLimit do?", "relevant": ["workloads/controllers/job.md"]},
+    {"id": "E6", "type": "exact-term", "question": "What does concurrencyPolicy do?", "relevant": ["workloads/controllers/cron-jobs.md"]},
+    {"id": "E7", "type": "exact-term", "question": "What is a kubernetes.io/basic-auth Secret?", "relevant": ["configuration/secret.md"]},
+    {"id": "E8", "type": "exact-term", "question": "What is internalTrafficPolicy?", "relevant": ["services-networking/service-traffic-policy.md", "services-networking/service.md"]},
+    {"id": "E9", "type": "exact-term", "question": "What happens when imagePullPolicy is IfNotPresent?", "relevant": ["containers/images.md"]},
+    {"id": "E10", "type": "exact-term", "question": "What does the NoExecute taint effect do?", "relevant": ["scheduling-eviction/taint-and-toleration.md"]},
+
+    {"id": "P1", "type": "paraphrase", "question": "How do I run a task every night at 2am?", "relevant": ["workloads/controllers/cron-jobs.md"]},
+    {"id": "P2", "type": "paraphrase", "question": "How can I keep at least two copies of my app running while nodes are drained for maintenance?", "relevant": ["workloads/pods/disruptions.md"]},
+    {"id": "P3", "type": "paraphrase", "question": "How do I keep my app's settings separate from the container image?", "relevant": ["configuration/configmap.md"]},
+    {"id": "P4", "type": "paraphrase", "question": "How do I automatically add more copies of my app when CPU usage goes up?", "relevant": ["workloads/autoscaling/horizontal-pod-autoscale.md"]},
+    {"id": "P5", "type": "paraphrase", "question": "How do I run one copy of a logging agent on every machine in the cluster?", "relevant": ["workloads/controllers/daemonset.md"]},
+    {"id": "P6", "type": "paraphrase", "question": "How do I keep certain Pods off a particular node?", "relevant": ["scheduling-eviction/taint-and-toleration.md", "scheduling-eviction/assign-pod-node.md"]},
+    {"id": "P7", "type": "paraphrase", "question": "How do I expose my web app outside the cluster with a hostname and HTTPS?", "relevant": ["services-networking/ingress.md", "services-networking/gateway.md"]},
+    {"id": "P8", "type": "paraphrase", "question": "How do I stop Pods from talking to each other unless I allow it?", "relevant": ["services-networking/network-policies.md"]},
+    {"id": "P9", "type": "paraphrase", "question": "How can one Pod find another application by name instead of by IP address?", "relevant": ["services-networking/dns-pod-service.md", "services-networking/service.md"]},
+    {"id": "P10", "type": "paraphrase", "question": "How do I give my app storage that survives Pod restarts?", "relevant": ["storage/persistent-volumes.md", "storage/volumes.md"]}
+]

@@ -22,6 +22,10 @@ CODE_FILES = [
     "ingest/pipeline.py",
     "scripts/init_db.py",
     "scripts/search.py",
+    "retrieval/methods.py",
+    "retrieval/reranker.py",
+    "retrieval/retriever.py",
+    "scripts/evaluate.py",
 ]
 failures = 0
 
@@ -79,6 +83,8 @@ def check_packages(provider: str) -> None:
 
 def check_data() -> None:
     print("\n4. Documents")
+    report((ROOT / "eval" / "questions.json").exists(), "eval/questions.json exists",
+           "extract the Phase 2 zip again")
     raw = ROOT / "data" / "raw"
     count = sum(1 for p in raw.rglob("*") if p.suffix.lower() in {".md", ".html", ".pdf", ".txt"})
     report(count > 0, f"{count} document files in data/raw", "download the docs (README step 4)")
@@ -99,6 +105,11 @@ def check_database() -> None:
                 "SELECT table_name FROM information_schema.tables WHERE table_schema = 'public'"
             )}
             report({"documents", "chunks"} <= tables, "tables exist", "run: python scripts/init_db.py")
+            has_tsv = conn.execute(
+                "SELECT EXISTS (SELECT 1 FROM information_schema.columns "
+                "WHERE table_name = 'chunks' AND column_name = 'content_tsv')"
+            ).fetchone()[0]
+            report(has_tsv, "keyword search column (Phase 2)", "run: python scripts/init_db.py")
             if "chunks" in tables:
                 rows = conn.execute(
                     "SELECT experiment, COUNT(*) FROM chunks GROUP BY experiment ORDER BY 1"
