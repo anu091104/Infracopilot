@@ -144,14 +144,6 @@ GROUP BY experiment;
 
 ## Experiment log (fill this in)
 
-Write 5 questions you know the answers to. For each experiment, count how many questions get the right chunk in the top 3. These questions become the start of your Phase 4 evaluation set.
-
-| Experiment | Chunks | Avg tokens | Right chunk in top 3 (out of 5) | Notes |
-|------------|--------|------------|---------------------------------|-------|
-| fixed_512_64_local | | | | |
-| recursive_512_64_local | | | | |
-| markdown_512_64_local | | | | |
-| markdown_256_32_local | | | | |
 
 ## Stretch tasks (do these yourself)
 
