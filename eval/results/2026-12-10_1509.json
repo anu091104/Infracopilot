@@ -1,0 +1,2914 @@
+[
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "C1",
+    "type": "conceptual",
+    "question": "How do I limit how much CPU and memory a container can use?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/policy/limit-range.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "C1",
+    "type": "conceptual",
+    "question": "How do I limit how much CPU and memory a container can use?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/configuration/windows-resource-management.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "C1",
+    "type": "conceptual",
+    "question": "How do I limit how much CPU and memory a container can use?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/policy/limit-range.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "C1",
+    "type": "conceptual",
+    "question": "How do I limit how much CPU and memory a container can use?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/policy/limit-range.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "C2",
+    "type": "conceptual",
+    "question": "What is the difference between a Deployment and a StatefulSet?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/controllers/replicaset.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "C2",
+    "type": "conceptual",
+    "question": "What is the difference between a Deployment and a StatefulSet?",
+    "rank": 7,
+    "top3": [
+      "kubernetes/workloads/_index.md",
+      "kubernetes/workloads/controllers/_index.md",
+      "kubernetes/architecture/self-healing.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "C2",
+    "type": "conceptual",
+    "question": "What is the difference between a Deployment and a StatefulSet?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/workloads/_index.md",
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/workloads/controllers/_index.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "C2",
+    "type": "conceptual",
+    "question": "What is the difference between a Deployment and a StatefulSet?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/workloads/_index.md",
+      "kubernetes/workloads/controllers/replicaset.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "C3",
+    "type": "conceptual",
+    "question": "How does a Service decide which Pods get its traffic?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/_index.md",
+      "kubernetes/services-networking/service.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "C3",
+    "type": "conceptual",
+    "question": "How does a Service decide which Pods get its traffic?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/scheduling-eviction/topology-spread-constraints.md",
+      "kubernetes/services-networking/_index.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "C3",
+    "type": "conceptual",
+    "question": "How does a Service decide which Pods get its traffic?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/services-networking/_index.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/services-networking/service-traffic-policy.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "C3",
+    "type": "conceptual",
+    "question": "How does a Service decide which Pods get its traffic?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/_index.md",
+      "kubernetes/services-networking/service.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "C4",
+    "type": "conceptual",
+    "question": "When does Kubernetes evict Pods because a node is low on memory?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/cluster-administration/swap-memory-management.md",
+      "kubernetes/scheduling-eviction/node-pressure-eviction.md",
+      "kubernetes/configuration/manage-resources-containers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "C4",
+    "type": "conceptual",
+    "question": "When does Kubernetes evict Pods because a node is low on memory?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/node-pressure-eviction.md",
+      "kubernetes/policy/resource-quotas.md",
+      "kubernetes/configuration/manage-resources-containers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "C4",
+    "type": "conceptual",
+    "question": "When does Kubernetes evict Pods because a node is low on memory?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/node-pressure-eviction.md",
+      "kubernetes/cluster-administration/swap-memory-management.md",
+      "kubernetes/storage/ephemeral-storage.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "C4",
+    "type": "conceptual",
+    "question": "When does Kubernetes evict Pods because a node is low on memory?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/cluster-administration/swap-memory-management.md",
+      "kubernetes/scheduling-eviction/node-pressure-eviction.md",
+      "kubernetes/configuration/manage-resources-containers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "C5",
+    "type": "conceptual",
+    "question": "How should I store passwords for my application?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/security/security-checklist.md",
+      "kubernetes/configuration/secret.md",
+      "kubernetes/configuration/configmap.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "C5",
+    "type": "conceptual",
+    "question": "How should I store passwords for my application?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/overview/_index.md",
+      "kubernetes/storage/volumes.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "C5",
+    "type": "conceptual",
+    "question": "How should I store passwords for my application?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/configuration/_index.md",
+      "kubernetes/configuration/configmap.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "C5",
+    "type": "conceptual",
+    "question": "How should I store passwords for my application?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/overview/_index.md",
+      "kubernetes/scheduling-eviction/assign-pod-node.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "C6",
+    "type": "conceptual",
+    "question": "What are the quality of service classes for Pods?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-qos.md",
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/scheduling-eviction/pod-priority-preemption.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "C6",
+    "type": "conceptual",
+    "question": "What are the quality of service classes for Pods?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/scheduling-eviction/pod-priority-preemption.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/policy/resource-quotas.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "C6",
+    "type": "conceptual",
+    "question": "What are the quality of service classes for Pods?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-qos.md",
+      "kubernetes/scheduling-eviction/pod-priority-preemption.md",
+      "kubernetes/security/multi-tenancy.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "C6",
+    "type": "conceptual",
+    "question": "What are the quality of service classes for Pods?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-qos.md",
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/resource-management/effective-pod-requests-limits.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "C7",
+    "type": "conceptual",
+    "question": "What is the difference between liveness, readiness and startup probes?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/probes.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/autoscaling/horizontal-pod-autoscale.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "C7",
+    "type": "conceptual",
+    "question": "What is the difference between liveness, readiness and startup probes?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/probes.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "C7",
+    "type": "conceptual",
+    "question": "What is the difference between liveness, readiness and startup probes?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/probes.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "C7",
+    "type": "conceptual",
+    "question": "What is the difference between liveness, readiness and startup probes?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/probes.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "C8",
+    "type": "conceptual",
+    "question": "What are init containers and when do they run?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/sidecar-containers.md",
+      "kubernetes/configuration/_index.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "C8",
+    "type": "conceptual",
+    "question": "What are init containers and when do they run?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/sidecar-containers.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "C8",
+    "type": "conceptual",
+    "question": "What are init containers and when do they run?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/sidecar-containers.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "C8",
+    "type": "conceptual",
+    "question": "What are init containers and when do they run?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/sidecar-containers.md",
+      "kubernetes/workloads/pods/_index.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E1",
+    "type": "exact-term",
+    "question": "What does CrashLoopBackOff mean?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/workloads/controllers/job.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E1",
+    "type": "exact-term",
+    "question": "What does CrashLoopBackOff mean?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/controllers/statefulset.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E1",
+    "type": "exact-term",
+    "question": "What does CrashLoopBackOff mean?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/workloads/controllers/statefulset.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E1",
+    "type": "exact-term",
+    "question": "What does CrashLoopBackOff mean?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/workloads/controllers/deployment.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E2",
+    "type": "exact-term",
+    "question": "What does maxSurge control?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/autoscaling/vertical-pod-autoscale.md",
+      "kubernetes/services-networking/endpoint-slices.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E2",
+    "type": "exact-term",
+    "question": "What does maxSurge control?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/management.md",
+      "kubernetes/cluster-administration/system-metrics.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E2",
+    "type": "exact-term",
+    "question": "What does maxSurge control?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/management.md",
+      "kubernetes/cluster-administration/flow-control.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E2",
+    "type": "exact-term",
+    "question": "What does maxSurge control?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/management.md",
+      "kubernetes/cluster-administration/flow-control.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E3",
+    "type": "exact-term",
+    "question": "What is ttlSecondsAfterFinished used for?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/ttlafterfinished.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/storage/persistent-volumes.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E3",
+    "type": "exact-term",
+    "question": "What is ttlSecondsAfterFinished used for?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/workloads/controllers/ttlafterfinished.md",
+      "kubernetes/architecture/garbage-collection.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E3",
+    "type": "exact-term",
+    "question": "What is ttlSecondsAfterFinished used for?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/ttlafterfinished.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E3",
+    "type": "exact-term",
+    "question": "What is ttlSecondsAfterFinished used for?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/ttlafterfinished.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/architecture/garbage-collection.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E4",
+    "type": "exact-term",
+    "question": "What is podManagementPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/security/pod-security-policy.md",
+      "kubernetes/workloads/workload-api/policies.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E4",
+    "type": "exact-term",
+    "question": "What is podManagementPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E4",
+    "type": "exact-term",
+    "question": "What is podManagementPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/resource-management/resource-managers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E4",
+    "type": "exact-term",
+    "question": "What is podManagementPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/security/pod-security-policy.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E5",
+    "type": "exact-term",
+    "question": "What does backoffLimit do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/configuration/secret.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E5",
+    "type": "exact-term",
+    "question": "What does backoffLimit do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E5",
+    "type": "exact-term",
+    "question": "What does backoffLimit do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/configuration/manage-resources-containers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E5",
+    "type": "exact-term",
+    "question": "What does backoffLimit do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/services-networking/ingress.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E6",
+    "type": "exact-term",
+    "question": "What does concurrencyPolicy do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/cluster-administration/flow-control.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E6",
+    "type": "exact-term",
+    "question": "What does concurrencyPolicy do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/workloads/workload-api/policies.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E6",
+    "type": "exact-term",
+    "question": "What does concurrencyPolicy do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/cluster-administration/flow-control.md",
+      "kubernetes/workloads/workload-api/policies.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E6",
+    "type": "exact-term",
+    "question": "What does concurrencyPolicy do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/services-networking/network-policies.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E7",
+    "type": "exact-term",
+    "question": "What is a kubernetes.io/basic-auth Secret?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/security/_index.md",
+      "kubernetes/security/hardening-guide/authentication-mechanisms.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E7",
+    "type": "exact-term",
+    "question": "What is a kubernetes.io/basic-auth Secret?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/security/_index.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E7",
+    "type": "exact-term",
+    "question": "What is a kubernetes.io/basic-auth Secret?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/security/_index.md",
+      "kubernetes/security/service-accounts.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E7",
+    "type": "exact-term",
+    "question": "What is a kubernetes.io/basic-auth Secret?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/configuration/_index.md",
+      "kubernetes/security/service-accounts.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E8",
+    "type": "exact-term",
+    "question": "What is internalTrafficPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/services-networking/topology-aware-routing.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E8",
+    "type": "exact-term",
+    "question": "What is internalTrafficPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/services-networking/topology-aware-routing.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E8",
+    "type": "exact-term",
+    "question": "What is internalTrafficPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/services-networking/topology-aware-routing.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E8",
+    "type": "exact-term",
+    "question": "What is internalTrafficPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/topology-aware-routing.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E9",
+    "type": "exact-term",
+    "question": "What happens when imagePullPolicy is IfNotPresent?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/containers/images.md",
+      "kubernetes/security/security-checklist.md",
+      "kubernetes/storage/volume-snapshot-classes.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E9",
+    "type": "exact-term",
+    "question": "What happens when imagePullPolicy is IfNotPresent?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/containers/images.md",
+      "kubernetes/services-networking/dns-pod-service.md",
+      "kubernetes/workloads/controllers/job.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E9",
+    "type": "exact-term",
+    "question": "What happens when imagePullPolicy is IfNotPresent?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/containers/images.md",
+      "kubernetes/security/security-checklist.md",
+      "kubernetes/configuration/secret.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E9",
+    "type": "exact-term",
+    "question": "What happens when imagePullPolicy is IfNotPresent?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/containers/images.md",
+      "kubernetes/scheduling-eviction/pod-priority-preemption.md",
+      "kubernetes/storage/volume-snapshot-classes.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "E10",
+    "type": "exact-term",
+    "question": "What does the NoExecute taint effect do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md",
+      "kubernetes/architecture/nodes.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "E10",
+    "type": "exact-term",
+    "question": "What does the NoExecute taint effect do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md",
+      "kubernetes/workloads/controllers/daemonset.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "E10",
+    "type": "exact-term",
+    "question": "What does the NoExecute taint effect do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md",
+      "kubernetes/workloads/controllers/daemonset.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "E10",
+    "type": "exact-term",
+    "question": "What does the NoExecute taint effect do?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md",
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/architecture/nodes.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P1",
+    "type": "paraphrase",
+    "question": "How do I run a task every night at 2am?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/workloads/autoscaling.md",
+      "kubernetes/workloads/controllers/ttlafterfinished.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P1",
+    "type": "paraphrase",
+    "question": "How do I run a task every night at 2am?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/workloads/_index.md",
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/workloads/controllers/_index.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P1",
+    "type": "paraphrase",
+    "question": "How do I run a task every night at 2am?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/workloads/_index.md",
+      "kubernetes/workloads/autoscaling.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P1",
+    "type": "paraphrase",
+    "question": "How do I run a task every night at 2am?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/workloads/_index.md",
+      "kubernetes/architecture/garbage-collection.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P2",
+    "type": "paraphrase",
+    "question": "How can I keep at least two copies of my app running while nodes are drained for maintenance?",
+    "rank": 6,
+    "top3": [
+      "kubernetes/scheduling-eviction/topology-spread-constraints.md",
+      "kubernetes/cluster-administration/node-autoscaling.md",
+      "kubernetes/cluster-administration/dra.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P2",
+    "type": "paraphrase",
+    "question": "How can I keep at least two copies of my app running while nodes are drained for maintenance?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/workloads/autoscaling/horizontal-pod-autoscale.md",
+      "kubernetes/architecture/nodes.md",
+      "kubernetes/overview/kubectl.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P2",
+    "type": "paraphrase",
+    "question": "How can I keep at least two copies of my app running while nodes are drained for maintenance?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/cluster-administration/dra.md",
+      "kubernetes/workloads/pods/disruptions.md",
+      "kubernetes/cluster-administration/flow-control.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P2",
+    "type": "paraphrase",
+    "question": "How can I keep at least two copies of my app running while nodes are drained for maintenance?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/cluster-administration/dra.md",
+      "kubernetes/architecture/nodes.md",
+      "kubernetes/workloads/pods/disruptions.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P3",
+    "type": "paraphrase",
+    "question": "How do I keep my app's settings separate from the container image?",
+    "rank": 9,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/containers/_index.md",
+      "kubernetes/containers/images.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P3",
+    "type": "paraphrase",
+    "question": "How do I keep my app's settings separate from the container image?",
+    "rank": 9,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/scheduling-eviction/assign-pod-node.md",
+      "kubernetes/security/cloud-native-security.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P3",
+    "type": "paraphrase",
+    "question": "How do I keep my app's settings separate from the container image?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/configuration/configmap.md",
+      "kubernetes/containers/_index.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P3",
+    "type": "paraphrase",
+    "question": "How do I keep my app's settings separate from the container image?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/containers/_index.md",
+      "kubernetes/configuration/configmap.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P4",
+    "type": "paraphrase",
+    "question": "How do I automatically add more copies of my app when CPU usage goes up?",
+    "rank": 6,
+    "top3": [
+      "kubernetes/workloads/management.md",
+      "kubernetes/workloads/controllers/replicationcontroller.md",
+      "kubernetes/workloads/pods/disruptions.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P4",
+    "type": "paraphrase",
+    "question": "How do I automatically add more copies of my app when CPU usage goes up?",
+    "rank": 6,
+    "top3": [
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/overview/_index.md",
+      "kubernetes/configuration/manage-resources-containers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P4",
+    "type": "paraphrase",
+    "question": "How do I automatically add more copies of my app when CPU usage goes up?",
+    "rank": 10,
+    "top3": [
+      "kubernetes/workloads/management.md",
+      "kubernetes/workloads/autoscaling.md",
+      "kubernetes/workloads/controllers/deployment.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P4",
+    "type": "paraphrase",
+    "question": "How do I automatically add more copies of my app when CPU usage goes up?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/workloads/autoscaling/vertical-pod-autoscale.md",
+      "kubernetes/workloads/autoscaling.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P5",
+    "type": "paraphrase",
+    "question": "How do I run one copy of a logging agent on every machine in the cluster?",
+    "rank": null,
+    "top3": [
+      "kubernetes/cluster-administration/logging.md",
+      "kubernetes/architecture/_index.md",
+      "kubernetes/cluster-administration/system-logs.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P5",
+    "type": "paraphrase",
+    "question": "How do I run one copy of a logging agent on every machine in the cluster?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/cluster-administration/logging.md",
+      "kubernetes/workloads/controllers/daemonset.md",
+      "kubernetes/cluster-administration/observability.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P5",
+    "type": "paraphrase",
+    "question": "How do I run one copy of a logging agent on every machine in the cluster?",
+    "rank": 6,
+    "top3": [
+      "kubernetes/cluster-administration/logging.md",
+      "kubernetes/cluster-administration/observability.md",
+      "kubernetes/architecture/_index.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P5",
+    "type": "paraphrase",
+    "question": "How do I run one copy of a logging agent on every machine in the cluster?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/cluster-administration/logging.md",
+      "kubernetes/workloads/controllers/daemonset.md",
+      "kubernetes/cluster-administration/observability.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P6",
+    "type": "paraphrase",
+    "question": "How do I keep certain Pods off a particular node?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/assign-pod-node.md",
+      "kubernetes/workloads/pods/advanced-pod-config.md",
+      "kubernetes/security/security-checklist.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P6",
+    "type": "paraphrase",
+    "question": "How do I keep certain Pods off a particular node?",
+    "rank": 7,
+    "top3": [
+      "kubernetes/cluster-administration/logging.md",
+      "kubernetes/workloads/controllers/daemonset.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P6",
+    "type": "paraphrase",
+    "question": "How do I keep certain Pods off a particular node?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/assign-pod-node.md",
+      "kubernetes/workloads/pods/disruptions.md",
+      "kubernetes/cluster-administration/logging.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P6",
+    "type": "paraphrase",
+    "question": "How do I keep certain Pods off a particular node?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/assign-pod-node.md",
+      "kubernetes/workloads/pods/advanced-pod-config.md",
+      "kubernetes/security/security-checklist.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P7",
+    "type": "paraphrase",
+    "question": "How do I expose my web app outside the cluster with a hostname and HTTPS?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/architecture/control-plane-node-communication.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/workloads/pods/probes.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P7",
+    "type": "paraphrase",
+    "question": "How do I expose my web app outside the cluster with a hostname and HTTPS?",
+    "rank": 6,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/windows/user-guide.md",
+      "kubernetes/scheduling-eviction/assign-pod-node.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P7",
+    "type": "paraphrase",
+    "question": "How do I expose my web app outside the cluster with a hostname and HTTPS?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/services-networking/ingress.md",
+      "kubernetes/configuration/secret.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P7",
+    "type": "paraphrase",
+    "question": "How do I expose my web app outside the cluster with a hostname and HTTPS?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/services-networking/ingress.md",
+      "kubernetes/configuration/secret.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P8",
+    "type": "paraphrase",
+    "question": "How do I stop Pods from talking to each other unless I allow it?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/security/pod-security-admission.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P8",
+    "type": "paraphrase",
+    "question": "How do I stop Pods from talking to each other unless I allow it?",
+    "rank": 10,
+    "top3": [
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/scheduling-eviction/scheduler-perf-tuning.md",
+      "kubernetes/workloads/_index.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P8",
+    "type": "paraphrase",
+    "question": "How do I stop Pods from talking to each other unless I allow it?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/scheduling-eviction/scheduler-perf-tuning.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P8",
+    "type": "paraphrase",
+    "question": "How do I stop Pods from talking to each other unless I allow it?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/scheduling-eviction/assign-pod-node.md",
+      "kubernetes/services-networking/network-policies.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P9",
+    "type": "paraphrase",
+    "question": "How can one Pod find another application by name instead of by IP address?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/services-networking/dns-pod-service.md",
+      "kubernetes/workloads/pods/downward-api.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P9",
+    "type": "paraphrase",
+    "question": "How can one Pod find another application by name instead of by IP address?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/workloads/pods/probes.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P9",
+    "type": "paraphrase",
+    "question": "How can one Pod find another application by name instead of by IP address?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/workloads/pods/downward-api.md",
+      "kubernetes/services-networking/service.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P9",
+    "type": "paraphrase",
+    "question": "How can one Pod find another application by name instead of by IP address?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/dns-pod-service.md",
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/workloads/pods/downward-api.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "vector",
+    "id": "P10",
+    "type": "paraphrase",
+    "question": "How do I give my app storage that survives Pod restarts?",
+    "rank": null,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/resource-management/pod-level-resource-managers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "keyword",
+    "id": "P10",
+    "type": "paraphrase",
+    "question": "How do I give my app storage that survives Pod restarts?",
+    "rank": 10,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "hybrid",
+    "id": "P10",
+    "type": "paraphrase",
+    "question": "How do I give my app storage that survives Pod restarts?",
+    "rank": null,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "markdown_512_64_local",
+    "mode": "rerank",
+    "id": "P10",
+    "type": "paraphrase",
+    "question": "How do I give my app storage that survives Pod restarts?",
+    "rank": null,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/configuration/manage-resources-containers.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "C1",
+    "type": "conceptual",
+    "question": "How do I limit how much CPU and memory a container can use?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/policy/limit-range.md",
+      "kubernetes/workloads/pods/downward-api.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "C1",
+    "type": "conceptual",
+    "question": "How do I limit how much CPU and memory a container can use?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/configuration/windows-resource-management.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "C1",
+    "type": "conceptual",
+    "question": "How do I limit how much CPU and memory a container can use?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/policy/limit-range.md",
+      "kubernetes/workloads/pods/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "C1",
+    "type": "conceptual",
+    "question": "How do I limit how much CPU and memory a container can use?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/policy/limit-range.md",
+      "kubernetes/workloads/pods/downward-api.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "C2",
+    "type": "conceptual",
+    "question": "What is the difference between a Deployment and a StatefulSet?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "C2",
+    "type": "conceptual",
+    "question": "What is the difference between a Deployment and a StatefulSet?",
+    "rank": null,
+    "top3": [
+      "kubernetes/workloads/_index.md",
+      "kubernetes/workloads/controllers/_index.md",
+      "kubernetes/architecture/self-healing.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "C2",
+    "type": "conceptual",
+    "question": "What is the difference between a Deployment and a StatefulSet?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/workloads/_index.md",
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/workloads/controllers/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "C2",
+    "type": "conceptual",
+    "question": "What is the difference between a Deployment and a StatefulSet?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/workloads/_index.md",
+      "kubernetes/workloads/management.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "C3",
+    "type": "conceptual",
+    "question": "How does a Service decide which Pods get its traffic?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/services-networking/_index.md",
+      "kubernetes/services-networking/service-traffic-policy.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "C3",
+    "type": "conceptual",
+    "question": "How does a Service decide which Pods get its traffic?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/scheduling-eviction/topology-spread-constraints.md",
+      "kubernetes/services-networking/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "C3",
+    "type": "conceptual",
+    "question": "How does a Service decide which Pods get its traffic?",
+    "rank": 5,
+    "top3": [
+      "kubernetes/services-networking/_index.md",
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/workloads/pods/pod-qos.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "C3",
+    "type": "conceptual",
+    "question": "How does a Service decide which Pods get its traffic?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/_index.md",
+      "kubernetes/services-networking/network-policies.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "C4",
+    "type": "conceptual",
+    "question": "When does Kubernetes evict Pods because a node is low on memory?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/cluster-administration/swap-memory-management.md",
+      "kubernetes/scheduling-eviction/node-pressure-eviction.md",
+      "kubernetes/workloads/pods/disruptions.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "C4",
+    "type": "conceptual",
+    "question": "When does Kubernetes evict Pods because a node is low on memory?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/node-pressure-eviction.md",
+      "kubernetes/policy/resource-quotas.md",
+      "kubernetes/workloads/pods/advanced-pod-config.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "C4",
+    "type": "conceptual",
+    "question": "When does Kubernetes evict Pods because a node is low on memory?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/node-pressure-eviction.md",
+      "kubernetes/cluster-administration/swap-memory-management.md",
+      "kubernetes/storage/ephemeral-storage.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "C4",
+    "type": "conceptual",
+    "question": "When does Kubernetes evict Pods because a node is low on memory?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/node-pressure-eviction.md",
+      "kubernetes/architecture/nodes.md",
+      "kubernetes/cluster-administration/swap-memory-management.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "C5",
+    "type": "conceptual",
+    "question": "How should I store passwords for my application?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/configuration/configmap.md",
+      "kubernetes/security/security-checklist.md",
+      "kubernetes/configuration/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "C5",
+    "type": "conceptual",
+    "question": "How should I store passwords for my application?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/configuration/_index.md",
+      "kubernetes/configuration/secret.md",
+      "kubernetes/overview/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "C5",
+    "type": "conceptual",
+    "question": "How should I store passwords for my application?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/configuration/_index.md",
+      "kubernetes/configuration/secret.md",
+      "kubernetes/configuration/configmap.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "C5",
+    "type": "conceptual",
+    "question": "How should I store passwords for my application?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/configuration/configmap.md",
+      "kubernetes/configuration/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "C6",
+    "type": "conceptual",
+    "question": "What are the quality of service classes for Pods?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-qos.md",
+      "kubernetes/workloads/pods/advanced-pod-config.md",
+      "kubernetes/security/multi-tenancy.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "C6",
+    "type": "conceptual",
+    "question": "What are the quality of service classes for Pods?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-qos.md",
+      "kubernetes/scheduling-eviction/pod-priority-preemption.md",
+      "kubernetes/policy/resource-quotas.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "C6",
+    "type": "conceptual",
+    "question": "What are the quality of service classes for Pods?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-qos.md",
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "C6",
+    "type": "conceptual",
+    "question": "What are the quality of service classes for Pods?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-qos.md",
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "C7",
+    "type": "conceptual",
+    "question": "What is the difference between liveness, readiness and startup probes?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/probes.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "C7",
+    "type": "conceptual",
+    "question": "What is the difference between liveness, readiness and startup probes?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/probes.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "C7",
+    "type": "conceptual",
+    "question": "What is the difference between liveness, readiness and startup probes?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/probes.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "C7",
+    "type": "conceptual",
+    "question": "What is the difference between liveness, readiness and startup probes?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/probes.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "C8",
+    "type": "conceptual",
+    "question": "What are init containers and when do they run?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/sidecar-containers.md",
+      "kubernetes/containers/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "C8",
+    "type": "conceptual",
+    "question": "What are init containers and when do they run?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/sidecar-containers.md",
+      "kubernetes/configuration/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "C8",
+    "type": "conceptual",
+    "question": "What are init containers and when do they run?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/sidecar-containers.md",
+      "kubernetes/resource-management/effective-pod-requests-limits.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "C8",
+    "type": "conceptual",
+    "question": "What are init containers and when do they run?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/sidecar-containers.md",
+      "kubernetes/resource-management/effective-pod-requests-limits.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E1",
+    "type": "exact-term",
+    "question": "What does CrashLoopBackOff mean?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/workloads/pods/pod-termination.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E1",
+    "type": "exact-term",
+    "question": "What does CrashLoopBackOff mean?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/controllers/statefulset.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E1",
+    "type": "exact-term",
+    "question": "What does CrashLoopBackOff mean?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/controllers/job.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E1",
+    "type": "exact-term",
+    "question": "What does CrashLoopBackOff mean?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/controllers/statefulset.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E2",
+    "type": "exact-term",
+    "question": "What does maxSurge control?",
+    "rank": null,
+    "top3": [
+      "kubernetes/cluster-administration/flow-control.md",
+      "kubernetes/architecture/controller.md",
+      "kubernetes/overview/working-with-objects/finalizers.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E2",
+    "type": "exact-term",
+    "question": "What does maxSurge control?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/management.md",
+      "kubernetes/cluster-administration/system-metrics.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E2",
+    "type": "exact-term",
+    "question": "What does maxSurge control?",
+    "rank": 5,
+    "top3": [
+      "kubernetes/cluster-administration/flow-control.md",
+      "kubernetes/workloads/pods/pod-qos.md",
+      "kubernetes/workloads/autoscaling/vertical-pod-autoscale.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E2",
+    "type": "exact-term",
+    "question": "What does maxSurge control?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/cluster-administration/flow-control.md",
+      "kubernetes/workloads/management.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E3",
+    "type": "exact-term",
+    "question": "What is ttlSecondsAfterFinished used for?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/ttlafterfinished.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/workloads/pods/probes.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E3",
+    "type": "exact-term",
+    "question": "What is ttlSecondsAfterFinished used for?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/ttlafterfinished.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/architecture/garbage-collection.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E3",
+    "type": "exact-term",
+    "question": "What is ttlSecondsAfterFinished used for?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/ttlafterfinished.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/workloads/pods/pod-termination.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E3",
+    "type": "exact-term",
+    "question": "What is ttlSecondsAfterFinished used for?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/workloads/controllers/ttlafterfinished.md",
+      "kubernetes/architecture/garbage-collection.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E4",
+    "type": "exact-term",
+    "question": "What is podManagementPolicy?",
+    "rank": null,
+    "top3": [
+      "kubernetes/security/pod-security-policy.md",
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/workloads/controllers/job.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E4",
+    "type": "exact-term",
+    "question": "What is podManagementPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/statefulset.md",
+      "kubernetes/resource-management/resource-managers.md",
+      "kubernetes/resource-management/pod-level-resource-managers.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E4",
+    "type": "exact-term",
+    "question": "What is podManagementPolicy?",
+    "rank": 10,
+    "top3": [
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/resource-management/pod-level-resource-managers.md",
+      "kubernetes/workloads/workload-api/policies.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E4",
+    "type": "exact-term",
+    "question": "What is podManagementPolicy?",
+    "rank": 6,
+    "top3": [
+      "kubernetes/workloads/workload-api/disruption-and-priority.md",
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/security/pod-security-policy.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E5",
+    "type": "exact-term",
+    "question": "What does backoffLimit do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/policy/limit-range.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E5",
+    "type": "exact-term",
+    "question": "What does backoffLimit do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E5",
+    "type": "exact-term",
+    "question": "What does backoffLimit do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/configuration/manage-resources-containers.md",
+      "kubernetes/policy/limit-range.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E5",
+    "type": "exact-term",
+    "question": "What does backoffLimit do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/job.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/policy/pid-limiting.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E6",
+    "type": "exact-term",
+    "question": "What does concurrencyPolicy do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/cluster-administration/flow-control.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E6",
+    "type": "exact-term",
+    "question": "What does concurrencyPolicy do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/workloads/workload-api/policies.md",
+      "kubernetes/workloads/controllers/statefulset.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E6",
+    "type": "exact-term",
+    "question": "What does concurrencyPolicy do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/cluster-administration/flow-control.md",
+      "kubernetes/services-networking/network-policies.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E6",
+    "type": "exact-term",
+    "question": "What does concurrencyPolicy do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/cluster-administration/flow-control.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E7",
+    "type": "exact-term",
+    "question": "What is a kubernetes.io/basic-auth Secret?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/security/service-accounts.md",
+      "kubernetes/containers/images.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E7",
+    "type": "exact-term",
+    "question": "What is a kubernetes.io/basic-auth Secret?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/security/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E7",
+    "type": "exact-term",
+    "question": "What is a kubernetes.io/basic-auth Secret?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/security/service-accounts.md",
+      "kubernetes/storage/storage-classes.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E7",
+    "type": "exact-term",
+    "question": "What is a kubernetes.io/basic-auth Secret?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/configuration/secret.md",
+      "kubernetes/security/service-accounts.md",
+      "kubernetes/storage/storage-classes.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E8",
+    "type": "exact-term",
+    "question": "What is internalTrafficPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/topology-aware-routing.md",
+      "kubernetes/services-networking/service.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E8",
+    "type": "exact-term",
+    "question": "What is internalTrafficPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/services-networking/topology-aware-routing.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E8",
+    "type": "exact-term",
+    "question": "What is internalTrafficPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/topology-aware-routing.md",
+      "kubernetes/services-networking/service.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E8",
+    "type": "exact-term",
+    "question": "What is internalTrafficPolicy?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service-traffic-policy.md",
+      "kubernetes/services-networking/topology-aware-routing.md",
+      "kubernetes/scheduling-eviction/scheduling-framework.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E9",
+    "type": "exact-term",
+    "question": "What happens when imagePullPolicy is IfNotPresent?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/containers/images.md",
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/configuration/secret.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E9",
+    "type": "exact-term",
+    "question": "What happens when imagePullPolicy is IfNotPresent?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/containers/images.md",
+      "kubernetes/services-networking/dns-pod-service.md",
+      "kubernetes/workloads/controllers/job.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E9",
+    "type": "exact-term",
+    "question": "What happens when imagePullPolicy is IfNotPresent?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/containers/images.md",
+      "kubernetes/security/security-checklist.md",
+      "kubernetes/configuration/secret.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E9",
+    "type": "exact-term",
+    "question": "What happens when imagePullPolicy is IfNotPresent?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/containers/images.md",
+      "kubernetes/scheduling-eviction/pod-priority-preemption.md",
+      "kubernetes/workloads/controllers/job.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "E10",
+    "type": "exact-term",
+    "question": "What does the NoExecute taint effect do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md",
+      "kubernetes/scheduling-eviction/topology-spread-constraints.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "E10",
+    "type": "exact-term",
+    "question": "What does the NoExecute taint effect do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md",
+      "kubernetes/cluster-administration/node-shutdown.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "E10",
+    "type": "exact-term",
+    "question": "What does the NoExecute taint effect do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md",
+      "kubernetes/cluster-administration/node-shutdown.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "E10",
+    "type": "exact-term",
+    "question": "What does the NoExecute taint effect do?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md",
+      "kubernetes/workloads/pods/disruptions.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P1",
+    "type": "paraphrase",
+    "question": "How do I run a task every night at 2am?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/workloads/controllers/ttlafterfinished.md",
+      "kubernetes/scheduling-eviction/scheduler-perf-tuning.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P1",
+    "type": "paraphrase",
+    "question": "How do I run a task every night at 2am?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/workloads/controllers/daemonset.md",
+      "kubernetes/architecture/_index.md",
+      "kubernetes/workloads/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P1",
+    "type": "paraphrase",
+    "question": "How do I run a task every night at 2am?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/scheduling-eviction/kube-scheduler.md",
+      "kubernetes/workloads/controllers/daemonset.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P1",
+    "type": "paraphrase",
+    "question": "How do I run a task every night at 2am?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/controllers/cron-jobs.md",
+      "kubernetes/workloads/_index.md",
+      "kubernetes/scheduling-eviction/running-multiple-schedulers.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P2",
+    "type": "paraphrase",
+    "question": "How can I keep at least two copies of my app running while nodes are drained for maintenance?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/disruptions.md",
+      "kubernetes/architecture/nodes.md",
+      "kubernetes/cluster-administration/node-autoscaling.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P2",
+    "type": "paraphrase",
+    "question": "How can I keep at least two copies of my app running while nodes are drained for maintenance?",
+    "rank": 6,
+    "top3": [
+      "kubernetes/architecture/nodes.md",
+      "kubernetes/overview/kubectl.md",
+      "kubernetes/workloads/controllers/replicationcontroller.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P2",
+    "type": "paraphrase",
+    "question": "How can I keep at least two copies of my app running while nodes are drained for maintenance?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/workloads/pods/disruptions.md",
+      "kubernetes/architecture/nodes.md",
+      "kubernetes/workloads/controllers/replicationcontroller.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P2",
+    "type": "paraphrase",
+    "question": "How can I keep at least two copies of my app running while nodes are drained for maintenance?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/architecture/nodes.md",
+      "kubernetes/workloads/pods/disruptions.md",
+      "kubernetes/workloads/controllers/daemonset.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P3",
+    "type": "paraphrase",
+    "question": "How do I keep my app's settings separate from the container image?",
+    "rank": 9,
+    "top3": [
+      "kubernetes/containers/images.md",
+      "kubernetes/containers/_index.md",
+      "kubernetes/security/pod-security-standards.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P3",
+    "type": "paraphrase",
+    "question": "How do I keep my app's settings separate from the container image?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/overview/working-with-objects/labels.md",
+      "kubernetes/configuration/configmap.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P3",
+    "type": "paraphrase",
+    "question": "How do I keep my app's settings separate from the container image?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/configuration/configmap.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P3",
+    "type": "paraphrase",
+    "question": "How do I keep my app's settings separate from the container image?",
+    "rank": 5,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/containers/images.md",
+      "kubernetes/security/cloud-native-security.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P4",
+    "type": "paraphrase",
+    "question": "How do I automatically add more copies of my app when CPU usage goes up?",
+    "rank": 7,
+    "top3": [
+      "kubernetes/workloads/management.md",
+      "kubernetes/workloads/autoscaling.md",
+      "kubernetes/configuration/manage-resources-containers.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P4",
+    "type": "paraphrase",
+    "question": "How do I automatically add more copies of my app when CPU usage goes up?",
+    "rank": null,
+    "top3": [
+      "kubernetes/workloads/controllers/deployment.md",
+      "kubernetes/workloads/autoscaling/vertical-pod-autoscale.md",
+      "kubernetes/workloads/autoscaling.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P4",
+    "type": "paraphrase",
+    "question": "How do I automatically add more copies of my app when CPU usage goes up?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/workloads/autoscaling.md",
+      "kubernetes/workloads/management.md",
+      "kubernetes/workloads/autoscaling/vertical-pod-autoscale.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P4",
+    "type": "paraphrase",
+    "question": "How do I automatically add more copies of my app when CPU usage goes up?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/workloads/autoscaling.md",
+      "kubernetes/workloads/autoscaling/horizontal-pod-autoscale.md",
+      "kubernetes/policy/resource-quotas.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P5",
+    "type": "paraphrase",
+    "question": "How do I run one copy of a logging agent on every machine in the cluster?",
+    "rank": null,
+    "top3": [
+      "kubernetes/cluster-administration/observability.md",
+      "kubernetes/cluster-administration/logging.md",
+      "kubernetes/architecture/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P5",
+    "type": "paraphrase",
+    "question": "How do I run one copy of a logging agent on every machine in the cluster?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/cluster-administration/logging.md",
+      "kubernetes/workloads/controllers/daemonset.md",
+      "kubernetes/workloads/controllers/replicaset.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P5",
+    "type": "paraphrase",
+    "question": "How do I run one copy of a logging agent on every machine in the cluster?",
+    "rank": 6,
+    "top3": [
+      "kubernetes/cluster-administration/logging.md",
+      "kubernetes/cluster-administration/observability.md",
+      "kubernetes/architecture/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P5",
+    "type": "paraphrase",
+    "question": "How do I run one copy of a logging agent on every machine in the cluster?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/cluster-administration/logging.md",
+      "kubernetes/cluster-administration/observability.md",
+      "kubernetes/workloads/controllers/daemonset.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P6",
+    "type": "paraphrase",
+    "question": "How do I keep certain Pods off a particular node?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/assign-pod-node.md",
+      "kubernetes/workloads/pods/disruptions.md",
+      "kubernetes/workloads/pods/advanced-pod-config.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P6",
+    "type": "paraphrase",
+    "question": "How do I keep certain Pods off a particular node?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/extend-kubernetes/api-extension/custom-resources.md",
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P6",
+    "type": "paraphrase",
+    "question": "How do I keep certain Pods off a particular node?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/assign-pod-node.md",
+      "kubernetes/extend-kubernetes/api-extension/custom-resources.md",
+      "kubernetes/scheduling-eviction/taint-and-toleration.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P6",
+    "type": "paraphrase",
+    "question": "How do I keep certain Pods off a particular node?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/scheduling-eviction/taint-and-toleration.md",
+      "kubernetes/scheduling-eviction/assign-pod-node.md",
+      "kubernetes/resource-management/dynamic-resource-allocation/device-taints.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P7",
+    "type": "paraphrase",
+    "question": "How do I expose my web app outside the cluster with a hostname and HTTPS?",
+    "rank": null,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/workloads/pods/probes.md",
+      "kubernetes/cluster-administration/admission-webhooks-good-practices.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P7",
+    "type": "paraphrase",
+    "question": "How do I expose my web app outside the cluster with a hostname and HTTPS?",
+    "rank": 9,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/windows/user-guide.md",
+      "kubernetes/scheduling-eviction/assign-pod-node.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P7",
+    "type": "paraphrase",
+    "question": "How do I expose my web app outside the cluster with a hostname and HTTPS?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/configuration/secret.md",
+      "kubernetes/workloads/controllers/statefulset.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P7",
+    "type": "paraphrase",
+    "question": "How do I expose my web app outside the cluster with a hostname and HTTPS?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/configuration/secret.md",
+      "kubernetes/services-networking/ingress.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P8",
+    "type": "paraphrase",
+    "question": "How do I stop Pods from talking to each other unless I allow it?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/workloads/pods/disruptions.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P8",
+    "type": "paraphrase",
+    "question": "How do I stop Pods from talking to each other unless I allow it?",
+    "rank": 7,
+    "top3": [
+      "kubernetes/architecture/nodes.md",
+      "kubernetes/workloads/_index.md",
+      "kubernetes/security/multi-tenancy.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P8",
+    "type": "paraphrase",
+    "question": "How do I stop Pods from talking to each other unless I allow it?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/architecture/nodes.md",
+      "kubernetes/services-networking/network-policies.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P8",
+    "type": "paraphrase",
+    "question": "How do I stop Pods from talking to each other unless I allow it?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/security/multi-tenancy.md",
+      "kubernetes/services-networking/network-policies.md",
+      "kubernetes/scheduling-eviction/taint-and-toleration.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P9",
+    "type": "paraphrase",
+    "question": "How can one Pod find another application by name instead of by IP address?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/service.md",
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/workloads/pods/downward-api.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P9",
+    "type": "paraphrase",
+    "question": "How can one Pod find another application by name instead of by IP address?",
+    "rank": 2,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/services-networking/service.md",
+      "kubernetes/scheduling-eviction/pod-priority-preemption.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P9",
+    "type": "paraphrase",
+    "question": "How can one Pod find another application by name instead of by IP address?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/workloads/pods/downward-api.md",
+      "kubernetes/services-networking/service.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P9",
+    "type": "paraphrase",
+    "question": "How can one Pod find another application by name instead of by IP address?",
+    "rank": 1,
+    "top3": [
+      "kubernetes/services-networking/dns-pod-service.md",
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/workloads/pods/downward-api.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "vector",
+    "id": "P10",
+    "type": "paraphrase",
+    "question": "How do I give my app storage that survives Pod restarts?",
+    "rank": null,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/controllers/job.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "keyword",
+    "id": "P10",
+    "type": "paraphrase",
+    "question": "How do I give my app storage that survives Pod restarts?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/workloads/pods/_index.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/storage/volumes.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "hybrid",
+    "id": "P10",
+    "type": "paraphrase",
+    "question": "How do I give my app storage that survives Pod restarts?",
+    "rank": 4,
+    "top3": [
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/_index.md"
+    ]
+  },
+  {
+    "experiment": "recursive_512_64_local",
+    "mode": "rerank",
+    "id": "P10",
+    "type": "paraphrase",
+    "question": "How do I give my app storage that survives Pod restarts?",
+    "rank": 3,
+    "top3": [
+      "kubernetes/workloads/pods/init-containers.md",
+      "kubernetes/workloads/pods/pod-lifecycle.md",
+      "kubernetes/storage/volumes.md"
+    ]
+  }
+]
