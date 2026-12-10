@@ -26,6 +26,11 @@ CODE_FILES = [
     "retrieval/reranker.py",
     "retrieval/retriever.py",
     "scripts/evaluate.py",
+    "generation/prompt.py",
+    "generation/llm.py",
+    "generation/answerer.py",
+    "scripts/ask.py",
+    "scripts/eval_answers.py",
 ]
 failures = 0
 
@@ -63,8 +68,8 @@ def check_env() -> str:
            "paste your Neon connection string")
     provider = os.getenv("EMBED_PROVIDER", "local").strip().lower()
     report(provider in ("local", "gemini"), f"EMBED_PROVIDER = {provider}", "use local or gemini")
-    if provider == "gemini":
-        report(bool(os.getenv("GEMINI_API_KEY")), "GEMINI_API_KEY is set", "add your key")
+    report(bool(os.getenv("GEMINI_API_KEY")), "GEMINI_API_KEY is set (needed for answers in Phase 3)",
+           "create a key in Google AI Studio and add it to .env")
     report(os.getenv("EMBED_DIM", "768") == "768", "EMBED_DIM = 768", "must match vector(768)")
     return provider
 
@@ -72,7 +77,7 @@ def check_env() -> str:
 def check_packages(provider: str) -> None:
     print("\n3. Packages")
     needed = ["psycopg", "pgvector", "numpy", "dotenv", "pypdf", "bs4"]
-    needed.append("fastembed" if provider == "local" else "google.genai")
+    needed += ["fastembed", "google.genai"]
     for module in needed:
         try:
             __import__(module)
