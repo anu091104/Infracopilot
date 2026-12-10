@@ -1,0 +1,7 @@
+[
+    {"id": "H1", "type": "exact-term", "question": "How do I stop a Job that runs too long using activeDeadlineSeconds?", "relevant": ["workloads/controllers/job.md"]},
+    {"id": "H2", "type": "exact-term", "question": "How many old versions does a Deployment keep, and what does revisionHistoryLimit change?", "relevant": ["workloads/controllers/deployment.md"]},
+    {"id": "H3", "type": "exact-term", "question": "How is a PreferNoSchedule taint different from a normal taint?", "relevant": ["scheduling-eviction/taint-and-toleration.md"]},
+    {"id": "H4", "type": "exact-term", "question": "What does the ReadWriteOnce access mode mean for a volume?", "relevant": ["storage/persistent-volumes.md"]},
+    {"id": "H5", "type": "exact-term", "question": "What does setting externalTrafficPolicy on a Service do?", "relevant": ["services-networking/service.md"]}
+]
