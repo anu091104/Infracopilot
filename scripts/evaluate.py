@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import time
 from collections import defaultdict
 from datetime import datetime
@@ -83,6 +84,8 @@ def build_report(records: list[dict], experiments: list[str], modes: list[str],
         "",
         f"{len(questions)} questions, file-level relevance, ranks counted up to {MAX_RANK}. "
         f"Took {seconds:.0f}s.",
+        "",
+        f"Reranker: {os.getenv('RERANK_MODEL', 'Xenova/ms-marco-MiniLM-L-6-v2')}",
     ]
 
     for experiment in experiments:

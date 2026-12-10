@@ -16,6 +16,7 @@ Concepts:
 from __future__ import annotations
 
 import math
+import re
 from dataclasses import dataclass, replace
 
 import numpy as np
@@ -196,3 +197,32 @@ def limit_per_document(hits: list[Hit], max_per_doc: int) -> list[Hit]:
             kept.append(hit)
             counts[hit.source_path] = counts.get(hit.source_path, 0) + 1
     return kept
+
+
+# ------------------------------------------------------- exact-match boost
+
+# Code identifiers: camelCase (backoffLimit), PascalCase with an inner
+# capital (CrashLoopBackOff, NoExecute), or dotted names (kubernetes.io/basic-auth).
+IDENTIFIER_RE = re.compile(r"\b[a-z]+[A-Z][A-Za-z0-9]*\b|\b[A-Z][a-z]+[A-Z][A-Za-z0-9]*\b|\b\w+\.\w+[\w./-]*")
+
+
+def find_identifiers(question: str) -> list[str]:
+    return IDENTIFIER_RE.findall(question)
+
+
+def boost_exact_matches(question: str, hits: list[Hit]) -> list[Hit]:
+    """If the question names a code identifier, move chunks that contain it
+    word for word ahead of chunks that don't, keeping the reranker's order
+    inside each group. The cross-encoder was trained on web questions and
+    doesn't treat 'podManagementPolicy' as special; a literal match is
+    strong evidence it can miss."""
+    identifiers = [i.lower() for i in find_identifiers(question)]
+    if not identifiers:
+        return hits
+
+    def contains_identifier(hit: Hit) -> bool:
+        text = f"{hit.section} {hit.content}".lower()
+        return any(identifier in text for identifier in identifiers)
+
+    # sorted() is stable: equal keys keep their original (reranked) order.
+    return sorted(hits, key=lambda hit: not contains_identifier(hit))

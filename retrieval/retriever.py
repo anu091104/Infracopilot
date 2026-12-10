@@ -4,6 +4,8 @@
     keyword : words only
     hybrid  : vector + keyword, merged with Reciprocal Rank Fusion
     rerank  : hybrid candidates, re-scored by a cross-encoder
+    boost   : rerank, then chunks containing a code identifier from the
+              question (e.g. backoffLimit) moved to the front
 
 The pipeline for "rerank":
 
@@ -19,13 +21,14 @@ from ingest.db import Database
 
 from .methods import (
     Hit,
+    boost_exact_matches,
     keyword_search,
     reciprocal_rank_fusion,
     supports_iterative_scan,
     vector_search,
 )
 
-MODES = ("vector", "keyword", "hybrid", "rerank")
+MODES = ("vector", "keyword", "hybrid", "rerank", "boost")
 
 
 class Retriever:
@@ -91,8 +94,8 @@ class Retriever:
         if unknown:
             raise ValueError(f"Unknown mode(s) {unknown}; choose from {MODES}")
 
-        needs_vector = bool({"vector", "hybrid", "rerank"} & set(modes))
-        needs_keyword = bool({"keyword", "hybrid", "rerank"} & set(modes))
+        needs_vector = bool({"vector", "hybrid", "rerank", "boost"} & set(modes))
+        needs_keyword = bool({"keyword", "hybrid", "rerank", "boost"} & set(modes))
         vector_hits = self._vector(question, experiment, query_vector) if needs_vector else []
         keyword_hits = self._keyword(question, experiment) if needs_keyword else []
 
@@ -101,12 +104,16 @@ class Retriever:
             results["vector"] = vector_hits
         if "keyword" in modes:
             results["keyword"] = keyword_hits
-        if {"hybrid", "rerank"} & set(modes):
+        if {"hybrid", "rerank", "boost"} & set(modes):
             fused = reciprocal_rank_fusion([vector_hits, keyword_hits], k=self.rrf_k)
             if "hybrid" in modes:
                 results["hybrid"] = fused
-            if "rerank" in modes:
-                results["rerank"] = self.reranker.rerank(question, fused[: self.rerank_k])
+            if {"rerank", "boost"} & set(modes):
+                reranked = self.reranker.rerank(question, fused[: self.rerank_k])
+                if "rerank" in modes:
+                    results["rerank"] = reranked
+                if "boost" in modes:
+                    results["boost"] = boost_exact_matches(question, reranked)
         return results
 
     def search(self, question: str, experiment: str, mode: str = "rerank") -> list[Hit]:
